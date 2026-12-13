@@ -1,0 +1,8 @@
+{
+  "message": "",
+  "diffThreshold": 4,
+  "staticBias": 0.7,
+  "blendLow": 0.15,
+  "blendHigh": 0.40,
+  "coarseRadius": 6
+}
